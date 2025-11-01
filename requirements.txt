@@ -1,0 +1,9 @@
+# OpenAI Python SDK
+openai>=1.12.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Data analysis and visualization
+numpy>=1.24.0
+matplotlib>=3.7.0

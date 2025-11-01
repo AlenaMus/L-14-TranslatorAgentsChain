@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific - exclude old demo results
+demo_error_analysis_*.csv
+demo_translation_results_*.json
+demo_translation_summary_*.csv
+
+# Logs
+*.log
+
+# Generated output files (keep structure, ignore specific runs)
+translation_results_*.json
+translation_summary_*.csv
+error_analysis_*.csv
+translation_chain_results.txt
+
+# Visualizations (generated files)
+visualizations/*.png
+!visualizations/.gitkeep

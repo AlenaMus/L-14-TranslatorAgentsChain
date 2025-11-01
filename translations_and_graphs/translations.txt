@@ -1,0 +1,1207 @@
+================================================================================
+DETAILED TRANSLATION RESULTS
+================================================================================
+
+Generated: 2025-11-01 16:20:58
+Total Sentences: 40
+
+
+================================================================================
+Sentence #1
+================================================================================
+
+Original (English):
+  His brother paints at the museum all year round with careful attention.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Его брат рисует в музее круглый год с тщательным вниманием.
+  Duration: 2.35s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: אחיו מצייר במוזיאון כל השנה בתשומת לב רבה.
+  Duration: 0.87s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: His brother paints in the museum all year round with great attention.
+  Duration: 1.15s
+
+Final Translation (back to English):
+  His brother paints in the museum all year round with great attention.
+
+Total Duration: 4.38s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #2
+================================================================================
+
+Original (English):
+  The manager cooks at the airport despite the challenges.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Менеджер готовит в аэропорту, несмотря на трудности.
+  Duration: 0.53s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: המנהל מתכונן בשדה התעופה, למרות הקשיים.
+  Duration: 0.95s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The manager is preparing at the airport, despite the difficulties.
+  Duration: 0.57s
+
+Final Translation (back to English):
+  The manager is preparing at the airport, despite the difficulties.
+
+Total Duration: 2.05s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #3
+================================================================================
+
+Original (English):
+  A customer drives happily in the library always with careful attention.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Клиент счастливо ездит по библиотеке, всегда проявляя осторожное внимание.
+  Duration: 0.88s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: הלקוח נוסע בשמחה בספרייה, תמיד מפגין תשומת לב זהירה.
+  Duration: 0.92s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The customer happily travels in the library, always showing careful attention.
+  Duration: 0.59s
+
+Final Translation (back to English):
+  The customer happily travels in the library, always showing careful attention.
+
+Total Duration: 2.39s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #4
+================================================================================
+
+Original (English):
+  A customer builds in the garden once a month for personal growth.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Клиент занимается строительством в саду раз в месяц для личностного роста.
+  Duration: 0.62s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: הלקוח עוסק בבנייה בגינה אחת לחודש לצורך צמיחה אישית.
+  Duration: 0.66s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The client is engaged in gardening once a month for personal growth.
+  Duration: 0.67s
+
+Final Translation (back to English):
+  The client is engaged in gardening once a month for personal growth.
+
+Total Duration: 1.95s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #5
+================================================================================
+
+Original (English):
+  A scientist dances at the restaurant to build something meaningful.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Ученый танцует в ресторане, чтобы создать что-то значимое.
+  Duration: 0.78s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: המדען רוקד במסעדה כדי ליצור משהו משמעותי.
+  Duration: 0.86s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The scientist dances in the restaurant to create something meaningful.
+  Duration: 1.61s
+
+Final Translation (back to English):
+  The scientist dances in the restaurant to create something meaningful.
+
+Total Duration: 3.26s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #6
+================================================================================
+
+Original (English):
+  The doctor develops at home for better understanding.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Доктор развивает свои навыки дома для лучшего понимания.
+  Duration: 0.67s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: הרופא מפתח את כישוריו בבית להבנה טובה יותר.
+  Duration: 1.86s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The doctor develops his skills at home for better understanding.
+  Duration: 0.65s
+
+Final Translation (back to English):
+  The doctor develops his skills at home for better understanding.
+
+Total Duration: 3.19s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #7
+================================================================================
+
+Original (English):
+  A scientist develops at the office with great dedication.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Ученый работает в офисе с большой преданностью.
+  Duration: 0.61s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: המדען עובד במשרד עם מסירות רבה.
+  Duration: 0.67s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The scientist works in the office with great dedication.
+  Duration: 0.54s
+
+Final Translation (back to English):
+  The scientist works in the office with great dedication.
+
+Total Duration: 1.83s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #8
+================================================================================
+
+Original (English):
+  The writer cooks patiently at the airport once a month despite the challenges.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Писатель терпеливо готовит в аэропорту раз в месяц, несмотря на трудности.
+  Duration: 1.05s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: הסופר מכין בסבלנות בשדה התעופה פעם בחודש, למרות הקשיים.
+  Duration: 0.83s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The writer patiently prepares at the airport once a month, despite the difficulties.
+  Duration: 1.32s
+
+Final Translation (back to English):
+  The writer patiently prepares at the airport once a month, despite the difficulties.
+
+Total Duration: 3.21s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #9
+================================================================================
+
+Original (English):
+  The chef reads at the restaurant during the week for the community.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Шеф-повар читает в ресторане на неделе для сообщества.
+  Duration: 0.78s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: שף קורא במסעדה במהלך השבוע לקהילה.
+  Duration: 0.51s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The chef is calling the community to the restaurant during the week.
+  Duration: 0.60s
+
+Final Translation (back to English):
+  The chef is calling the community to the restaurant during the week.
+
+Total Duration: 1.89s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #10
+================================================================================
+
+Original (English):
+  His brother thinks by the lake every morning to build something meaningful.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Его брат каждое утро у озера думает о том, чтобы построить что-то значимое.
+  Duration: 0.66s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: אחיו חושב כל בוקר ליד האגם לבנות משהו משמעותי.
+  Duration: 0.80s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: His brother thinks every morning by the lake about building something meaningful.
+  Duration: 0.63s
+
+Final Translation (back to English):
+  His brother thinks every morning by the lake about building something meaningful.
+
+Total Duration: 2.10s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #11
+================================================================================
+
+Original (English):
+  The athlete thinks at the beach in spring with great dedication.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Спортсмен размышляет на пляже весной с большой преданностью.
+  Duration: 0.94s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: הספורטאי מהרהר על החוף באביב עם הרבה מסירות.
+  Duration: 0.76s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The athlete reflects on the beach in spring with a lot of dedication.
+  Duration: 0.58s
+
+Final Translation (back to English):
+  The athlete reflects on the beach in spring with a lot of dedication.
+
+Total Duration: 2.28s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #12
+================================================================================
+
+Original (English):
+  A customer learns patiently in the city throughout autumn with a positive attitude.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Клиент терпеливо учится в городе всю осень с позитивным настроем.
+  Duration: 0.74s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: הלקוח לומד בעיר בסבלנות כל הסתיו עם גישה חיובית.
+  Duration: 0.71s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The client patiently studies in the city all autumn with a positive attitude.
+  Duration: 0.88s
+
+Final Translation (back to English):
+  The client patiently studies in the city all autumn with a positive attitude.
+
+Total Duration: 2.33s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #13
+================================================================================
+
+Original (English):
+  The manager walks in the classroom regularly despite the challenges.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Менеджер регулярно заходит в класс, несмотря на трудности.
+  Duration: 0.75s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: המנהל נכנס לכיתה באופן קבוע, למרות הקשיים.
+  Duration: 0.67s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The principal enters the classroom regularly, despite the difficulties.
+  Duration: 0.67s
+
+Final Translation (back to English):
+  The principal enters the classroom regularly, despite the difficulties.
+
+Total Duration: 2.11s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #14
+================================================================================
+
+Original (English):
+  A customer watches at the hospital in summer for personal growth.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Клиент наблюдает в больнице летом для личностного роста.
+  Duration: 0.97s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: הלקוח מתבונן בבית החולים בקיץ לצורך צמיחה אישית.
+  Duration: 1.12s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The client is observing the hospital in the summer for personal growth.
+  Duration: 0.67s
+
+Final Translation (back to English):
+  The client is observing the hospital in the summer for personal growth.
+
+Total Duration: 2.77s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #15
+================================================================================
+
+Original (English):
+  A musician designs enthusiastically in the park with careful attention.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Музыкант с энтузиазмом работает в парке, уделяя внимательное внимание.
+  Duration: 1.48s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: המוזיקאי עובד בהתלהבות בפארק, מעניק תשומת לב רבה.
+  Duration: 0.86s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The musician works enthusiastically in the park, giving a lot of attention.
+  Duration: 0.89s
+
+Final Translation (back to English):
+  The musician works enthusiastically in the park, giving a lot of attention.
+
+Total Duration: 3.23s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #16
+================================================================================
+
+Original (English):
+  A dog listens slowly at home on weekends with careful attention.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Собака медленно слушает дома по выходным с вниманием.
+  Duration: 0.85s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: הכלב מקשיב בבית לאט בסופי שבוע בתשומת לב.
+  Duration: 0.70s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The dog listens at home slowly on weekends with attention.
+  Duration: 0.66s
+
+Final Translation (back to English):
+  The dog listens at home slowly on weekends with attention.
+
+Total Duration: 2.22s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #17
+================================================================================
+
+Original (English):
+  The cat works at the hospital occasionally to build something meaningful.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Кот время от времени работает в больнице, чтобы создать что-то значимое.
+  Duration: 1.00s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: החתול עובד מדי פעם בבית החולים כדי ליצור משהו משמעותי.
+  Duration: 0.70s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The cat works occasionally at the hospital to create something meaningful.
+  Duration: 0.64s
+
+Final Translation (back to English):
+  The cat works occasionally at the hospital to create something meaningful.
+
+Total Duration: 2.35s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #18
+================================================================================
+
+Original (English):
+  The chef walks on the street sometimes for personal growth.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Шеф-повар иногда гуляет по улице для личностного роста.
+  Duration: 0.92s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: השף לפעמים מטייל ברחוב לצורך צמיחה אישית.
+  Duration: 0.85s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The chef sometimes walks down the street for personal growth.
+  Duration: 0.57s
+
+Final Translation (back to English):
+  The chef sometimes walks down the street for personal growth.
+
+Total Duration: 2.36s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #19
+================================================================================
+
+Original (English):
+  A scientist reads passionately in the library always to achieve their goals.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Ученый с увлечением читает в библиотеке, всегда стремясь достичь своих целей.
+  Duration: 1.74s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: מדען מתלהב קורא בספרייה, תמיד שואף להשיג את מטרותיו.
+  Duration: 0.78s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: An enthusiastic scientist is reading in the library, always striving to achieve his goals.
+  Duration: 0.59s
+
+Final Translation (back to English):
+  An enthusiastic scientist is reading in the library, always striving to achieve his goals.
+
+Total Duration: 3.11s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #20
+================================================================================
+
+Original (English):
+  The writer dances gently by the lake for the community.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Писатель танцует нежно у озера для сообщества.
+  Duration: 0.90s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: הסופר רוקד בעדינות ליד האגם עבור הקהילה.
+  Duration: 0.70s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The writer dances gently by the lake for the community.
+  Duration: 0.72s
+
+Final Translation (back to English):
+  The writer dances gently by the lake for the community.
+
+Total Duration: 2.33s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #21
+================================================================================
+
+Original (English):
+  His brother designs meticulously in the studio for creative expression.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Его брат тщательно разрабатывает проекты в студии для творческого самовыражения.
+  Duration: 0.81s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: אחיו מפתח בקפידה פרויקטים בסטודיו לביטוי יצירתי.
+  Duration: 0.80s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: His brother carefully develops projects in the studio for creative expression.
+  Duration: 0.64s
+
+Final Translation (back to English):
+  His brother carefully develops projects in the studio for creative expression.
+
+Total Duration: 2.26s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #22
+================================================================================
+
+Original (English):
+  A customer speaks eagerly on the street to expand their knowledge.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Клиент с энтузиазмом говорит на улице, чтобы расширить свои знания.
+  Duration: 0.73s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: הלקוח בהתלהבות מדבר ברחוב כדי להרחיב את הידע שלו.
+  Duration: 0.79s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The customer is enthusiastically talking in the street to expand his knowledge.
+  Duration: 0.62s
+
+Final Translation (back to English):
+  The customer is enthusiastically talking in the street to expand his knowledge.
+
+Total Duration: 2.16s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #23
+================================================================================
+
+Original (English):
+  The pilot flies confidently in the laboratory all year round for professional development.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Пилот уверенно летает в лаборатории круглый год для профессионального развития.
+  Duration: 0.90s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: הטייס טס בביטחון במעבדה במשך כל השנה להתפתחות מקצועית.
+  Duration: 0.68s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The pilot flew confidently in the lab throughout the year for professional development.
+  Duration: 0.60s
+
+Final Translation (back to English):
+  The pilot flew confidently in the lab throughout the year for professional development.
+
+Total Duration: 2.19s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #24
+================================================================================
+
+Original (English):
+  The student speaks gently at home every morning to make a difference.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Студент каждое утро говорит мягко дома, чтобы что-то изменить.
+  Duration: 0.71s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: הסטודנט אומר כל בוקר בעדינות בבית, כדי לשנות משהו.
+  Duration: 1.20s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The student says gently every morning at home, in order to change something.
+  Duration: 0.69s
+
+Final Translation (back to English):
+  The student says gently every morning at home, in order to change something.
+
+Total Duration: 2.60s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #25
+================================================================================
+
+Original (English):
+  The artist explores professionally at the office for the community.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Художник профессионально исследует в офисе для сообщества.
+  Duration: 0.70s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: האמנית חוקרת באופן מקצועי במשרד עבור הקהילה.
+  Duration: 0.73s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The artist is professionally researching in the office for the community.
+  Duration: 0.90s
+
+Final Translation (back to English):
+  The artist is professionally researching in the office for the community.
+
+Total Duration: 2.33s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #26
+================================================================================
+
+Original (English):
+  The chef watches patiently in the city all year round.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Шеф-повар терпеливо наблюдает в городе круглый год.
+  Duration: 0.61s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: השף צופה בסבלנות בעיר כל השנה.
+  Duration: 2.67s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The chef patiently watches the city all year round.
+  Duration: 0.59s
+
+Final Translation (back to English):
+  The chef patiently watches the city all year round.
+
+Total Duration: 3.89s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #27
+================================================================================
+
+Original (English):
+  The teacher flies at the concert every evening for the community.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Учитель каждый вечер летает на концерт для сообщества.
+  Duration: 0.56s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: המורה טס כל ערב להופעה עבור הקהילה.
+  Duration: 0.81s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The teacher flies every evening for a performance for the community.
+  Duration: 1.32s
+
+Final Translation (back to English):
+  The teacher flies every evening for a performance for the community.
+
+Total Duration: 2.69s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #28
+================================================================================
+
+Original (English):
+  The artist creates efficiently in the kitchen to achieve their goals.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Художник эффективно работает на кухне, чтобы достичь своих целей.
+  Duration: 0.64s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: האמנית עובדת ביעילות במטבח כדי להשיג את מטרותיה.
+  Duration: 0.67s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The artist works efficiently in the kitchen to achieve her goals.
+  Duration: 0.65s
+
+Final Translation (back to English):
+  The artist works efficiently in the kitchen to achieve her goals.
+
+Total Duration: 1.96s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #29
+================================================================================
+
+Original (English):
+  His brother speaks at the hospital on Mondays to achieve their goals.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Его брат говорит в больнице по понедельникам, чтобы достичь их целей.
+  Duration: 0.83s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: אחיו מדבר בבית החולים בימי שני כדי להשיג את המטרות שלהם.
+  Duration: 0.75s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: His brother speaks at the hospital on Mondays to achieve their goals.
+  Duration: 0.88s
+
+Final Translation (back to English):
+  His brother speaks at the hospital on Mondays to achieve their goals.
+
+Total Duration: 2.46s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #30
+================================================================================
+
+Original (English):
+  Her sister creates at the store with unwavering commitment.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Её сестра создает в магазине с непоколебимой преданностью.
+  Duration: 0.83s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: אחותה יוצרת בחנות בנאמנות בלתי מעורערת.
+  Duration: 1.02s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: Her sister creates in the store with unwavering loyalty.
+  Duration: 0.58s
+
+Final Translation (back to English):
+  Her sister creates in the store with unwavering loyalty.
+
+Total Duration: 2.44s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #31
+================================================================================
+
+Original (English):
+  The driver explores in the park always with careful attention.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Водитель всегда внимательно исследует парк.
+  Duration: 0.72s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: הנהג תמיד בודק בקפידה את הפארק.
+  Duration: 0.73s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The driver always carefully checks the park.
+  Duration: 0.53s
+
+Final Translation (back to English):
+  The driver always carefully checks the park.
+
+Total Duration: 1.99s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #32
+================================================================================
+
+Original (English):
+  The cat writes in the classroom often despite the challenges.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Кот часто пишет в классе, несмотря на трудности.
+  Duration: 0.59s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: החתול כותב הרבה בכיתה, למרות הקשיים.
+  Duration: 0.69s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The cat writes a lot in class, despite the difficulties.
+  Duration: 0.61s
+
+Final Translation (back to English):
+  The cat writes a lot in class, despite the difficulties.
+
+Total Duration: 1.89s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #33
+================================================================================
+
+Original (English):
+  A musician drives at the store frequently for better understanding.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Музыкант часто заезжает в магазин для лучшего понимания.
+  Duration: 0.68s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: המוזיקאי לעיתים קרובות עוצר בחנות כדי להבין טוב יותר.
+  Duration: 0.66s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The musician often stops by the store to understand better.
+  Duration: 0.63s
+
+Final Translation (back to English):
+  The musician often stops by the store to understand better.
+
+Total Duration: 1.99s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #34
+================================================================================
+
+Original (English):
+  Her sister watches diligently at the restaurant sometimes with great dedication.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Её сестра иногда с большим усердием внимательно наблюдает за рестораном.
+  Duration: 1.21s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: אחותה לפעמים במרץ רב מתבוננת בקפידה במסעדה.
+  Duration: 0.91s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: Her sister sometimes observes the restaurant carefully with great enthusiasm.
+  Duration: 0.65s
+
+Final Translation (back to English):
+  Her sister sometimes observes the restaurant carefully with great enthusiasm.
+
+Total Duration: 2.77s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #35
+================================================================================
+
+Original (English):
+  A scientist flies passionately at the store in summer with careful attention.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Ученый страстно летает по магазину летом с тщательным вниманием.
+  Duration: 0.79s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: המדען מתעופף בחנות בקיץ עם תשומת לב קפדנית.
+  Duration: 0.67s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The scientist is flying in the store in the summer with meticulous attention.
+  Duration: 0.89s
+
+Final Translation (back to English):
+  The scientist is flying in the store in the summer with meticulous attention.
+
+Total Duration: 2.37s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #36
+================================================================================
+
+Original (English):
+  The manager runs efficiently by the lake in spring to achieve their goals.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Менеджер эффективно бегает у озера весной, чтобы достичь своих целей.
+  Duration: 0.65s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: המנהל רץ ביעילות ליד האגם באביב כדי להשיג את מטרותיו.
+  Duration: 0.76s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The manager runs efficiently by the lake in spring to achieve his goals.
+  Duration: 0.73s
+
+Final Translation (back to English):
+  The manager runs efficiently by the lake in spring to achieve his goals.
+
+Total Duration: 2.15s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #37
+================================================================================
+
+Original (English):
+  The teacher plays in the park often with great dedication.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Учитель часто играет в парке с большой преданностью.
+  Duration: 0.82s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: המורה משחק לעיתים קרובות בפארק עם הרבה מסירות.
+  Duration: 0.67s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The teacher often plays in the park with a lot of dedication.
+  Duration: 0.84s
+
+Final Translation (back to English):
+  The teacher often plays in the park with a lot of dedication.
+
+Total Duration: 2.33s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #38
+================================================================================
+
+Original (English):
+  The artist develops enthusiastically at the beach every morning with careful attention.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Художник с энтузиазмом занимается на пляже каждое утро, уделяя внимательное внимание.
+  Duration: 1.01s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: האמן מתעסק בהתלהבות בחוף כל בוקר, מקדיש תשומת לב רבה.
+  Duration: 0.92s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: The artist enthusiastically engages at the beach every morning, dedicating a lot of attention.
+  Duration: 0.89s
+
+Final Translation (back to English):
+  The artist enthusiastically engages at the beach every morning, dedicating a lot of attention.
+
+Total Duration: 2.83s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #39
+================================================================================
+
+Original (English):
+  The chef speaks in the park with great dedication.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Шеф-повар с большим увлечением говорит в парке.
+  Duration: 0.59s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: שף עם תשוקה רבה מדבר בפארק.
+  Duration: 0.59s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: A chef with great passion is speaking in the park.
+  Duration: 0.54s
+
+Final Translation (back to English):
+  A chef with great passion is speaking in the park.
+
+Total Duration: 1.73s
+Status: ✓ SUCCESS
+
+================================================================================
+Sentence #40
+================================================================================
+
+Original (English):
+  A dog teaches enthusiastically at the store to make a difference.
+
+Translation Chain:
+
+  Step: EnglishToRussian
+  English → Russian
+  Result: Собака с энтузиазмом учит в магазине, чтобы внести изменения.
+  Duration: 0.92s
+
+  Step: RussianToHebrew
+  Russian → Hebrew
+  Result: כלב בהתלהבות לומד בחנות כדי לבצע שינויים.
+  Duration: 0.65s
+
+  Step: HebrewToEnglish
+  Hebrew → English
+  Result: A dog enthusiastically learns in the store to make changes.
+  Duration: 0.96s
+
+Final Translation (back to English):
+  A dog enthusiastically learns in the store to make changes.
+
+Total Duration: 2.54s
+Status: ✓ SUCCESS
